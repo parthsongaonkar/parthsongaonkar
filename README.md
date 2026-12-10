@@ -2,6 +2,16 @@
 
 ## 📂 Projects
 
+### 🤖 Fund Document Assistant (RAG on Microsoft Foundry)
+
+A retrieval-augmented (RAG) assistant that answers questions about a fictional fund's documents using GPT-4.1 on Microsoft Foundry, with a 32-question evaluation showing accuracy rising from 34% to 98% and invented facts falling from 17 to 0.
+
+**Key Skills:** Python · RAG · Microsoft Foundry · GPT-4.1 · Responses API · Vector Search · LLM Evaluation · Git
+
+🔗 [View Project](https://github.com/parthsongaonkar/fund-doc-assistant)
+
+---
+
 ### 🗄️ Data Integration and Governance
 A professional data management portfolio covering end-to-end 
 ETL pipeline development using MySQL and Pentaho, and a 
